@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تهنئة عيد الأضحى المبارك</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital@0;1&family=Tajawal:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="stars"></div>
+    
+    <div class="moon"></div>
+
+    <div class="container">
+        
+        <div class="input-card" id="inputCard">
+            <h2>عيد أضحى مبارك 🥳</h2>
+            <p>أدخل اسمك لتصلك التهنئة الخاصة بك:</p>
+            <input type="text" id="userName" placeholder="اكتب اسمك هنا..." maxlength="20">
+            <button id="startBtn">عرض التهنئة</button>
+        </div>
+
+        <div class="envelope-wrapper hidden" id="envelopeWrapper">
+            <div class="envelope">
+                <div class="flap"></div>
+                <div class="pocket"></div>
+                
+                <div class="card" id="greetingCard">
+                    <div class="card-content">
+                        <div class="sheep-art">🐑</div>
+                        <h1 class="greeting-text" id="personalizedMessage">كل عام وأنت بخير</h1>
+                        <p class="sub-text">تقبل الله منا ومنكم صالح الأعمال، وأعاده الله علينا وعليكم باليمن والبركات. عيدكم مبارك! ❤️</p>
+                    </div>
+                </div>
+
+                <div class="seal" id="envelopeSeal">
+                    <span>عيد<br>مبارك</span>
+                </div>
+            </div>
+            <p class="hint-text">اضغط على الختم لفتح الرسالة ✉️</p>
+        </div>
+
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
